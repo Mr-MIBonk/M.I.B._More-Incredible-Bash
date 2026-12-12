@@ -335,7 +335,7 @@ function LITTLE2BIG {
 		IFSstage2
 
 		# TODO ifs-root-stage2 could be dumped after flash and compared against SHA1 of patch file
-		#      rccd is only run if error occured, to document the failure
+		#      rccd is only run if error occurred, to document the failure
 		. $thisdir/rccd -d #backup RCC after flash
 		. $thisdir/fecel -fec #check for FECs and add new once if required
 		[ $MIBMO = 1 ] && . $thisdir/fecel -el
